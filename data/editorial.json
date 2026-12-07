@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T07:50:02Z",
+  "checkedAt": "2026-12-07T21:43:35Z",
   "notices": [
+    {
+      "id": "ruet-a522ba0a",
+      "category": "Admission",
+      "title": "RUET Admission",
+      "summary": "RUET Admission RUET Admission Home Prospectus Notice Contact Login FAQ Rajshahi University of Engineering & Technology Schedule of Undergraduate Admission Test 2026-2027 Title Date & Time Application submission starting date and time 12-December-2026, Saturday, 10:00 AM Application submission closing date and time 07-J",
+      "publishedAt": "2026-12-08",
+      "source": "RUET Admission",
+      "url": "https://admission.ruet.ac.bd/index.php",
+      "ai": true
+    },
     {
       "id": "dshe-8de6e09a",
       "category": "Admission",
