@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T15:58:32Z",
+  "checkedAt": "2026-12-30T21:58:44Z",
   "notices": [
+    {
+      "id": "dshe-21fd7ab1",
+      "category": "Admission",
+      "title": "সাধারণ বিজ্ঞপ্তি",
+      "summary": "বিজ্ঞপ্তি ও প্রজ্ঞাপন | মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর বাংলাদেশ জাতীয় তথ্য বাতায়ন অফিসের ধরণ নির্বাচন করুন স্বায়ত্তশাসিত মন্ত্রণালয় মন্ত্রণালয় বিভাগ অধিদপ্তর কর্পোরেশন কমিশন কোম্পানি কর্তৃপক্ষ/অথরিটি এজেন্সী কাউন্সিল ট্রাস্ট জাদুঘর ফাউন্ডেশন একাডেমি দপ্তর/সংস্থা বোর্ড ইনস্টিটিউট ফেডারেশন ব্যুরো এডুকেশন বোর্ড ব্যাংক",
+      "publishedAt": "2026-12-31",
+      "source": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর (DSHE)",
+      "url": "https://dshe.gov.bd/pages/notification-circulars",
+      "ai": true
+    },
+    {
+      "id": "cuet-76731d5d",
+      "category": "Admission",
+      "title": "CUET Admission Portal",
+      "summary": "Home – CUET Admission CUET Admission Portal Home Notices Prospectus Criteria About FAQ Contact Check Eligibility Candidate Login ☾ Applications closed Undergraduate Admission 2026–27 Check Eligibility & Apply Applicant Login GCE A-Level / British Curriculum applicant? English-medium entry (closed) Key Dates Eligibility",
+      "publishedAt": "2026-12-31",
+      "source": "CUET Admission",
+      "url": "https://admission.cuet.ac.bd/",
+      "ai": true
+    },
+    {
+      "id": "cuet-7a5c2734",
+      "category": "Admission",
+      "title": "All notices →",
+      "summary": "Notices – CUET Admission CUET Admission Portal Home Notices Prospectus Criteria About FAQ Contact Check Eligibility Candidate Login ☾ Home / Notices Notices Admission Cycle 2026-27 30 Dec general 2026 CUET Undergraduate Admission Circular 2026-27 CUET Undergraduate Admission Circular 2026-27 PDF &copy; 2026 CUET.",
+      "publishedAt": "2026-12-31",
+      "source": "CUET Admission",
+      "url": "https://admission.cuet.ac.bd/notices",
+      "ai": true
+    },
     {
       "id": "dshe-747f2e0d",
       "category": "Admission",
