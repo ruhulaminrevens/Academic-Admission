@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T02:28:04Z",
+  "checkedAt": "2026-12-31T10:34:48Z",
   "notices": [
+    {
+      "id": "dshe-044c2cfd",
+      "category": "Admission",
+      "title": "‘Teacher Training’ এবং ‘Japanese Studies’ কোর্সে অধ্যয়নের জন্য জাপান সরকার প্রদত্ত MEXT Scholarship-2027. ৩১-১২-২০২৬ নতুন সাধারণ",
+      "summary": "‘Teacher Training’ এবং ‘Japanese Studies’ কোর্সে অধ্যয়নের জন্য জাপান সরকার প্রদত্ত Mext Scholarship 2027. | নোটিশ | মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর বাংলাদেশ জাতীয় তথ্য বাতায়ন অফিসের ধরণ নির্বাচন করুন স্বায়ত্তশাসিত মন্ত্রণালয় মন্ত্রণালয় বিভাগ অধিদপ্তর কর্পোরেশন কমিশন কোম্পানি কর্তৃপক্ষ/অথরিটি এজেন্সী কাউন্সিল ট্রাস্ট",
+      "publishedAt": "2026-12-31",
+      "source": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর (DSHE)",
+      "url": "https://dshe.gov.bd/pages/notices/teacher-training-%E0%A6%8F%E0%A6%AC%E0%A6%82-japanese-studies-%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%9F%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%9C%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%A4%E0%A7%8D%E0%A6%A4-mext-scholarship-2027-euqqu8-6b361205cf0a32488d06c83d",
+      "ai": true
+    },
+    {
+      "id": "cuet-421cf29b",
+      "category": "Admission",
+      "title": "Check Eligibility & Apply →",
+      "summary": "Eligibility Check – CUET Admission CUET Admission Portal Home Notices Prospectus Criteria About FAQ Contact Check Eligibility Candidate Login ☾ Home / Eligibility Check National Curriculum Eligibility Check For students who appeared in HSC, Alim or equivalent national curriculum board exams. Enter your exam details HSC",
+      "publishedAt": "2026-12-31",
+      "source": "CUET Admission",
+      "url": "https://admission.cuet.ac.bd/eligibility",
+      "ai": true
+    },
     {
       "id": "dshe-21fd7ab1",
       "category": "Admission",
